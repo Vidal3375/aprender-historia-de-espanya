@@ -1,5 +1,5 @@
 /* =====================================================================
-   JUEGO: EJE CRONOLÓGICO · ESPAÑA 1800-1856
+   JUEGO: EJE CRONOLÓGICO · ESPAÑA 1800-1898
    ---------------------------------------------------------------------
    Este archivo contiene TODO el contenido del juego «eje-cronologico.html».
    Puedes editarlo con cualquier editor de texto (o desde la web de GitHub).
@@ -32,14 +32,18 @@
      LIB  = Libro edebé: «Fases de la guerra» y apartado 5
             «La emancipación de la América española (1810-1824)».
      T1-5 = Resumen de los Temas 1-5 (ya usado en datos/crisis-antiguo-regimen.js).
+     REV  = Ampliación 1856-1898. No hay apuntes de esta etapa en el
+            proyecto: la lista de hechos y años la propuso Claude y la
+            aprobó el profesor (diciembre de 2026). Los meses y días, y las
+            explicaciones, son de Claude y conviene revisarlos.
 
    IMÁGENES: todas de Wikimedia Commons, comprobada la licencia en la
-   ficha de cada archivo (noviembre de 2026). Se guardan en img/eje/.
+   ficha de cada archivo (noviembre y diciembre de 2026). Se guardan en img/eje/.
    ===================================================================== */
 
 window.EJE_CRONOLOGICO = {
   titulo: "Eje cronológico",
-  subtitulo: "España, 1800-1856",
+  subtitulo: "España, 1800-1898",
   carpetaImagenes: "img/eje/",
 
   fuentes: {
@@ -47,7 +51,8 @@ window.EJE_CRONOLOGICO = {
     B4: "Resumen «Bloque 4: la construcción del Estado Liberal (1833-1874)»",
     PPT: "Presentación edebé «La crisis del Antiguo Régimen» (2016)",
     LIB: "Libro de Historia de España, edebé (fases de la guerra; ap. 5, emancipación de América)",
-    "T1-5": "Resumen de los Temas 1-5 (banco de preguntas del proyecto)"
+    "T1-5": "Resumen de los Temas 1-5 (banco de preguntas del proyecto)",
+    REV: "Ampliación 1856-1898: hechos y años propuestos por Claude y revisados por el profesor"
   },
 
   /* Etapas: nombres y fechas tal y como aparecen en los apuntes. */
@@ -61,7 +66,10 @@ window.EJE_CRONOLOGICO = {
     mcristina:   { nombre: "Regencia de María Cristina (hasta 1840)",      color: "#9a5b7a", fuente: "B4" },
     espartero:   { nombre: "Regencia de Espartero (1840-1843)",            color: "#b5762a", fuente: "B4" },
     moderada:    { nombre: "Década Moderada (1844-1854)",                  color: "#35557f", fuente: "B4" },
-    bienio:      { nombre: "Bienio Progresista (1854-1856)",               color: "#6b8a2a", fuente: "B4" }
+    bienio:      { nombre: "Bienio Progresista (1854-1856)",               color: "#6b8a2a", fuente: "B4" },
+    isabelfin:   { nombre: "Final del reinado de Isabel II (1856-1868)",   color: "#8a5a3a", fuente: "B4; REV" },
+    sexenio:     { nombre: "Sexenio Democrático (1868-1874)",              color: "#a8466a", fuente: "B4 (temario); REV" },
+    restauracion1874: { nombre: "Restauración borbónica (desde 1874)",     color: "#3f7f86", fuente: "REV" }
   },
 
   /* ----------------------------------------------------------------
@@ -107,7 +115,28 @@ window.EJE_CRONOLOGICO = {
     "odonnell":         { img: "odonnell.jpg", obra: "Leopoldo O'Donnell", autor: "Autor desconocido", fecha: "s. XIX", lugar: "Museo del Ejército (Toledo)", licencia: "Dominio público", archivo: "Leopoldo_O'Donnell_y_Jorris.jpg" },
     "pirala-odonnell":  { img: "pirala-odonnell.jpg", obra: "Leopoldo O'Donnell (litografía)", autor: "Antonio Pirala (obra)", fecha: "1889", lugar: "", licencia: "Dominio público", archivo: "Leopoldo_ODonnell.jpg" },
     "lucas-1854":       { img: "lucas-revolucion-1854.jpg", obra: "Episodio de la revolución de 1854 en la Puerta del Sol", autor: "Eugenio Lucas Velázquez", fecha: "h. 1855", lugar: "Museo de Historia de Madrid", licencia: "Dominio público", archivo: "Episodio_de_la_revolución_de_1854_en_la_Puerta_del_Sol_(cropped).JPG" },
-    "nin-madoz":        { img: "nin-madoz.jpg", obra: "Pascual Madoz", autor: "José Nin y Tudó", fecha: "1873", lugar: "Congreso de los Diputados", licencia: "Dominio público", archivo: "Pascual_Madoz,_de_José_Nin_y_Tudó_(1873),_Congreso_de_los_Diputados_(2).jpg" }
+    "nin-madoz":        { img: "nin-madoz.jpg", obra: "Pascual Madoz", autor: "José Nin y Tudó", fecha: "1873", lugar: "Congreso de los Diputados", licencia: "Dominio público", archivo: "Pascual_Madoz,_de_José_Nin_y_Tudó_(1873),_Congreso_de_los_Diputados_(2).jpg" },
+
+    /* --- Ampliación 1856-1898 --- */
+    "fortuny-tetuan":   { img: "fortuny-tetuan.jpg", obra: "La batalla de Tetuán", autor: "Marià Fortuny", fecha: "1862-1864", lugar: "Museu Nacional d'Art de Catalunya", licencia: "Dominio público", archivo: "Fortuny_La_batalla_de_Tetuan.jpg" },
+    "prim-1855":        { img: "prim-1855.jpg", obra: "Juan Prim (grabado del Semanario Pintoresco Español)", autor: "Semanario Pintoresco Español", fecha: "1855", lugar: "", licencia: "CC BY 4.0", archivo: "Retrato_de_Juan_Prim_y_Prats.jpg" },
+    "san-gil":          { img: "fusilamientos-san-gil.jpg", obra: "Fusilamientos del 25 de junio de 1866 (grabado)", autor: "Ilustración de unos «Anales desde 1843»", fecha: "s. XIX", lugar: "Biblioteca de la Universidad de Sevilla (digitalización)", licencia: "CC BY 2.0", archivo: "Fusilamientos_del_25_de_Junio_de_1866_(Segunda_parte_de_la_Guerra_Civil._Anales_desde_1843_hasta_el_fallecimiento_de_don_Alfonso_XII).jpg" },
+    "regnault-prim":    { img: "regnault-prim.jpg", obra: "Juan Prim, 8 de octubre de 1868", autor: "Henri Regnault", fecha: "1869", lugar: "Reproducción de la Bibliothèque municipale de Nancy", licencia: "Dominio público", archivo: "Juan_Prim_-_8_octobre_1868_755_814.jpg" },
+    "cespedes":         { img: "cespedes.jpg", obra: "Carlos Manuel de Céspedes", autor: "Autor desconocido", fecha: "s. XIX", lugar: "", licencia: "Dominio público", archivo: "Carlos_Manuel_de_Cespedes.jpg" },
+    "gisbert-serrano":  { img: "gisbert-serrano.jpg", obra: "El capitán general Francisco Serrano, duque de la Torre", autor: "Antonio Gisbert", fecha: "1870-1871", lugar: "Museo del Prado", licencia: "Dominio público", archivo: "El_capitán_general_Francisco_Serrano,_duque_de_la_Torre.jpg" },
+    "ribera-amadeo":    { img: "ribera-amadeo.jpg", obra: "Retrato del rey Amadeo I de España", autor: "Carlos Luis de Ribera", fecha: "s. XIX", lugar: "Banco de España", licencia: "Dominio público", archivo: "Retrato_de_Amadeo_I_de_España_(Banco_de_España).jpg" },
+    "oroquieta":        { img: "urrabieta-oroquieta.jpg", obra: "Acción de Oroquieta, 4 de mayo de 1872 (grabado)", autor: "Vicente Urrabieta", fecha: "1872", lugar: "", licencia: "Dominio público", archivo: "Action_of_Oroquieta,_on_the_afternoon_of_May_4th_1872.jpg" },
+    "padro-republica":  { img: "padro-republica.jpg", obra: "Alegoría de la Primera República (litografía)", autor: "Tomás Padró", fecha: "1873", lugar: "Biblioteca de Catalunya", licencia: "Dominio público", archivo: "Alegoría_de_la_Primera_República_Española,_por_Tomás_Padró.jpg" },
+    "font-cartagena":   { img: "font-cartagena.jpg", obra: "Combate naval de Cartagena (11 de octubre de 1873)", autor: "Joan Font i Vidal", fecha: "antes de 1885", lugar: "", licencia: "Dominio público", archivo: "Combate_naval_de_Cartagena_(11_de_octubre_de_1873).jpg" },
+    "vierge-pavia":     { img: "vierge-pavia.jpg", obra: "La Guardia Civil, por orden del general Pavía, disuelve las Cortes (grabado de Le Monde Illustré)", autor: "Daniel Vierge", fecha: "1874", lugar: "", licencia: "Dominio público", archivo: "Événements_d'Espagne,_Madrid,_la_garde_civile,_par_l'ordre_du_général_Pavía,_disperse_les_membres_des_Cortès_après_la_séance_du_2_janvier,_de_Vierge.jpg" },
+    "madrazo-alfonso":  { img: "madrazo-alfonso-xii.jpg", obra: "El rey Alfonso XII", autor: "Federico de Madrazo", fecha: "1886", lugar: "Museo del Prado", licencia: "Dominio público", archivo: "Retrato_del_rey_Alfonso_XII_(Museo_del_Prado).jpg" },
+    "madrazo-mcampos":  { img: "madrazo-martinez-campos.jpg", obra: "El general Arsenio Martínez Campos", autor: "Federico de Madrazo", fecha: "1889", lugar: "Senado", licencia: "Dominio público", archivo: "General_Arsenio_Martínez_Campos_(1831-1900).jpg" },
+    "madrazo-canovas":  { img: "madrazo-canovas.jpg", obra: "Antonio Cánovas del Castillo", autor: "Federico de Madrazo", fecha: "1889", lugar: "Museo del Prado", licencia: "Dominio público", archivo: "Antonio_Cánovas_del_Castillo_(Museo_del_Prado).jpg" },
+    "franzen-sagasta":  { img: "franzen-sagasta.jpg", obra: "Práxedes Mateo Sagasta (fotografía publicada en La Ilustración Española y Americana)", autor: "Christian Franzen", fecha: "antes de 1903", lugar: "", licencia: "Dominio público", archivo: "Práxedes_Mateo_Sagasta,_de_Christian_Franzen.jpg" },
+    "marti":            { img: "marti-1892.jpg", obra: "José Martí en Kingston, Jamaica (fotografía)", autor: "Juan Bautista Valdés", fecha: "1892", lugar: "", licencia: "CC0 (dominio público)", archivo: "José_Marti_retrato_cuerpo_entero_Jamaica_1892.jpg" },
+    "comba-canovas":    { img: "comba-canovas.jpg", obra: "Asesinato de Cánovas del Castillo (grabado)", autor: "Juan Comba", fecha: "1897", lugar: "", licencia: "Dominio público", archivo: "Asesinato_de_Cánovas_del_Castillo_(Juan_Comba).jpg" },
+    "maine":            { img: "maine-1898.jpg", obra: "Buzos en los restos del Maine, puerto de La Habana (fotografía)", autor: "Strohmeyer & Wyman / Underwood & Underwood", fecha: "1898", lugar: "", licencia: "Dominio público", archivo: "Maine_Wreck_(1898).jpg" },
+    "chartran-paz":     { img: "chartran-protocolo.jpg", obra: "Firma del protocolo de paz entre España y Estados Unidos, 12 de agosto de 1898", autor: "Théobald Chartran", fecha: "1899", lugar: "", licencia: "Dominio público", archivo: "Signing_of_the_Peace_Protocol_Between_Spain_and_the_United_States,_August_12,_1898,_(1899),_by_Theobald_Chartran.jpg", nota: "Muestra el protocolo de agosto de 1898 que preparó el Tratado de París, no la firma del tratado." }
   },
 
   cartas: [
@@ -443,6 +472,161 @@ window.EJE_CRONOLOGICO = {
       pista: "Una Constitución progresista que nunca llegó a entrar en vigor.",
       explicacion: "Proclamaba la soberanía nacional y ampliaba los derechos individuales. Después volvieron los moderados y O'Donnell restableció la Constitución de 1845.",
       fuente: "B4", img: "laurent-espartero"
+    },
+
+    /* ==================== FINAL DEL REINADO DE ISABEL II ====================
+       Ampliación 1856-1898 (fuente REV): hechos y años aprobados por el
+       profesor; meses, días y explicaciones propuestos por Claude.        */
+    {
+      id: "marruecos", titulo: "Guerra de Marruecos", tipo: "guerra", nivel: "normal",
+      desde: "1859-10", hasta: "1860-04", fechaTexto: "1859-1860", etapa: "isabelfin",
+      pista: "El gobierno de O'Donnell declara la guerra al sultán de Marruecos.",
+      explicacion: "Fue la gran aventura exterior de la Unión Liberal. Tras la toma de Tetuán, la paz de Wad-Ras (1860) dio a España una indemnización y la ampliación del territorio de Ceuta.",
+      fuente: "REV", img: "fortuny-tetuan"
+    },
+    {
+      id: "san-gil", titulo: "Sublevación del cuartel de San Gil", tipo: "pronunciamiento", nivel: "extremo",
+      desde: "1866-06-22", fechaTexto: "22 de junio de 1866", etapa: "isabelfin",
+      pista: "Sargentos de artillería se sublevan en Madrid contra Isabel II y fracasan.",
+      explicacion: "La represión fue durísima: decenas de sargentos fueron fusilados. Mostró lo aislado que estaba el régimen de Isabel II.",
+      fuente: "REV", img: "san-gil"
+    },
+    {
+      id: "ostende", titulo: "Pacto de Ostende", tipo: "tratado", nivel: "normal",
+      desde: "1866-08-16", fechaTexto: "16 de agosto de 1866", etapa: "isabelfin",
+      pista: "Progresistas y demócratas, en el exilio, acuerdan derribar a Isabel II.",
+      explicacion: "Lo impulsó el general Prim. En 1867 se sumaron los unionistas. Fue la base de la revolución de 1868.",
+      fuente: "REV", img: "prim-1855"
+    },
+
+    /* ==================== SEXENIO DEMOCRÁTICO ==================== */
+    {
+      id: "gloriosa", titulo: "«La Gloriosa»: cae Isabel II", tipo: "pronunciamiento", nivel: "basico",
+      desde: "1868-09", fechaTexto: "Septiembre de 1868", etapa: "sexenio",
+      pista: "Prim, Serrano y el almirante Topete se sublevan en Cádiz.",
+      explicacion: "Tras la batalla de Alcolea, Isabel II marchó al exilio. Empezaba el Sexenio Democrático (1868-1874).",
+      fuente: "B4 (temario: la revolución de 1868); REV", img: "regnault-prim"
+    },
+    {
+      id: "yara", titulo: "Grito de Yara: empieza la Guerra de los Diez Años", tipo: "guerra", nivel: "normal",
+      desde: "1868-10-10", fechaTexto: "10 de octubre de 1868", etapa: "sexenio",
+      pista: "Carlos Manuel de Céspedes inicia en Cuba la lucha por la independencia.",
+      explicacion: "La guerra duró hasta la Paz de Zanjón (1878).",
+      fuente: "B4 (temario: la guerra de Cuba); REV", img: "cespedes"
+    },
+    {
+      id: "constitucion-1869", titulo: "Constitución de 1869", tipo: "constitucion", nivel: "basico",
+      desde: "1869-06", fechaTexto: "Junio de 1869", etapa: "sexenio",
+      pista: "La primera constitución democrática española.",
+      explicacion: "Soberanía nacional, sufragio universal masculino, amplios derechos y libertad de cultos, con la monarquía como forma de gobierno. Mientras se buscaba un rey, Serrano fue regente.",
+      fuente: "REV", img: "gisbert-serrano"
+    },
+    {
+      id: "amadeo", titulo: "Amadeo de Saboya, elegido rey; asesinato de Prim", tipo: "clave", nivel: "basico",
+      desde: "1870-11", hasta: "1870-12", fechaTexto: "Noviembre-diciembre de 1870", etapa: "sexenio",
+      pista: "Las Cortes eligen rey a un príncipe de la casa de Saboya.",
+      explicacion: "Su principal apoyo, el general Prim, murió por un atentado en diciembre de 1870, justo antes de que llegara el nuevo rey.",
+      fuente: "B4 (temario: la monarquía de Amadeo I); REV", img: "ribera-amadeo"
+    },
+    {
+      id: "tercera-carlista", titulo: "Empieza la Tercera Guerra Carlista", tipo: "guerra", nivel: "normal",
+      desde: "1872", fechaTexto: "1872", etapa: "sexenio",
+      pista: "Los carlistas se alzan de nuevo, ahora con Carlos VII como pretendiente.",
+      explicacion: "La guerra duró hasta 1876 y terminó con la derrota carlista, ya en la Restauración.",
+      fuente: "B4 (temario: la tercera guerra carlista); REV", img: "oroquieta"
+    },
+    {
+      id: "republica", titulo: "Abdica Amadeo I: Primera República", tipo: "clave", nivel: "basico",
+      desde: "1873-02-11", fechaTexto: "11 de febrero de 1873", etapa: "sexenio",
+      pista: "Sin apoyos, el rey renuncia y las Cortes proclaman la República.",
+      explicacion: "En menos de un año tuvo cuatro presidentes: Figueras, Pi y Margall, Salmerón y Castelar.",
+      fuente: "B4 (temario: la Primera República); REV", img: "padro-republica"
+    },
+    {
+      id: "cantonal", titulo: "Insurrección cantonal", tipo: "clave", nivel: "normal",
+      desde: "1873-07", fechaTexto: "Julio de 1873", etapa: "sexenio",
+      pista: "Varias ciudades se proclaman cantones independientes. Cartagena es el último en caer.",
+      explicacion: "Los republicanos federales intransigentes quisieron construir la federación desde abajo. Cartagena resistió hasta enero de 1874.",
+      fuente: "B4 (temario: la insurrección cantonal); REV", img: "font-cartagena"
+    },
+    {
+      id: "pavia", titulo: "Golpe de Pavía", tipo: "pronunciamiento", nivel: "normal",
+      desde: "1874-01-03", fechaTexto: "3 de enero de 1874", etapa: "sexenio",
+      pista: "El general Pavía disuelve las Cortes republicanas.",
+      explicacion: "Le siguió una república autoritaria dirigida por Serrano, antesala de la Restauración.",
+      fuente: "REV", img: "vierge-pavia"
+    },
+    {
+      id: "sandhurst", titulo: "Manifiesto de Sandhurst", tipo: "manifiesto", nivel: "normal",
+      desde: "1874-12-01", fechaTexto: "1 de diciembre de 1874", etapa: "sexenio",
+      pista: "El hijo de Isabel II se ofrece como rey constitucional.",
+      explicacion: "Lo preparó Cánovas del Castillo. El príncipe Alfonso lo firmó en la academia militar británica de Sandhurst.",
+      fuente: "REV", img: "madrazo-alfonso"
+    },
+    {
+      id: "sagunto", titulo: "Pronunciamiento de Martínez Campos en Sagunto", tipo: "pronunciamiento", nivel: "basico",
+      desde: "1874-12-29", fechaTexto: "29 de diciembre de 1874", etapa: "restauracion1874",
+      pista: "Un general proclama rey a Alfonso XII.",
+      explicacion: "Se adelantó a Cánovas, que quería una restauración sin pronunciamiento. Empezaba la Restauración borbónica.",
+      fuente: "REV", img: "madrazo-mcampos"
+    },
+
+    /* ==================== RESTAURACIÓN ==================== */
+    {
+      id: "constitucion-1876", titulo: "Constitución de 1876", tipo: "constitucion", nivel: "basico",
+      desde: "1876-06", fechaTexto: "Junio de 1876", etapa: "restauracion1874",
+      pista: "La constitución de la Restauración, obra de Cánovas.",
+      explicacion: "Soberanía compartida entre el rey y las Cortes, y confesionalidad católica con tolerancia de otros cultos. Fue la base del turno pacífico entre conservadores y liberales.",
+      fuente: "REV", img: "madrazo-canovas"
+    },
+    {
+      id: "zanjon", titulo: "Paz de Zanjón", tipo: "tratado", nivel: "normal",
+      desde: "1878-02-10", fechaTexto: "10 de febrero de 1878", etapa: "restauracion1874",
+      pista: "Acaba la Guerra de los Diez Años en Cuba.",
+      explicacion: "La negoció el general Martínez Campos. Prometía reformas en Cuba que apenas se cumplieron.",
+      fuente: "REV", img: "madrazo-mcampos"
+    },
+    {
+      id: "pardo", titulo: "Pacto de El Pardo; muere Alfonso XII", tipo: "tratado", nivel: "normal",
+      desde: "1885-11", fechaTexto: "Noviembre de 1885", etapa: "restauracion1874",
+      pista: "Cánovas y Sagasta acuerdan turnarse en el gobierno.",
+      explicacion: "Fue un acuerdo no escrito para dar estabilidad al sistema al morir Alfonso XII. Empezaba la regencia de María Cristina de Habsburgo.",
+      fuente: "REV", img: "franzen-sagasta"
+    },
+    {
+      id: "sufragio-1890", titulo: "Sufragio universal masculino", tipo: "constitucion", nivel: "normal",
+      desde: "1890-06", fechaTexto: "Junio de 1890", etapa: "restauracion1874",
+      pista: "Un gobierno liberal de Sagasta da el voto a todos los hombres mayores de 25 años.",
+      explicacion: "En la práctica, el caciquismo y el fraude electoral siguieron decidiendo los resultados.",
+      fuente: "REV", img: "franzen-sagasta"
+    },
+    {
+      id: "baire", titulo: "Grito de Baire: guerra de Cuba", tipo: "guerra", nivel: "normal",
+      desde: "1895-02-24", fechaTexto: "24 de febrero de 1895", etapa: "restauracion1874",
+      pista: "Empieza la última guerra de independencia cubana, impulsada por José Martí.",
+      explicacion: "Martí murió en combate ese mismo año. La guerra acabó provocando la intervención de Estados Unidos en 1898.",
+      fuente: "REV", img: "marti"
+    },
+    {
+      id: "asesinato-canovas", titulo: "Asesinato de Cánovas", tipo: "clave", nivel: "normal",
+      desde: "1897-08-08", fechaTexto: "8 de agosto de 1897", etapa: "restauracion1874",
+      pista: "Un anarquista mata al jefe del gobierno en un balneario.",
+      explicacion: "Lo mató el anarquista italiano Michele Angiolillo en el balneario de Santa Águeda (Guipúzcoa).",
+      fuente: "REV", img: "comba-canovas"
+    },
+    {
+      id: "maine", titulo: "Hundimiento del Maine: guerra con Estados Unidos", tipo: "guerra", nivel: "basico",
+      desde: "1898-02-15", hasta: "1898-04", fechaTexto: "Febrero-abril de 1898", etapa: "restauracion1874",
+      pista: "Explota un acorazado estadounidense en La Habana y Estados Unidos acaba declarando la guerra.",
+      explicacion: "Las escuadras españolas fueron destruidas en Cavite (Filipinas) y en Santiago de Cuba.",
+      fuente: "REV", img: "maine"
+    },
+    {
+      id: "paris-1898", titulo: "Tratado de París", tipo: "tratado", nivel: "basico",
+      desde: "1898-12-10", fechaTexto: "10 de diciembre de 1898", etapa: "restauracion1874",
+      pista: "España pierde lo que le quedaba de su imperio colonial.",
+      explicacion: "Cuba se independizó, y España cedió Puerto Rico, Filipinas y Guam a Estados Unidos. Es el «Desastre del 98».",
+      fuente: "REV", img: "chartran-paz"
     }
   ]
 };

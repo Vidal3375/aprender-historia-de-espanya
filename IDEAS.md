@@ -13,7 +13,7 @@ Lista de ideas pendientes para el repositorio. Norma para todas: el contenido sa
 ## Con material que falta
 
 - [ ] **Vocabulario.** Tarjetas de repaso o un juego de emparejar términos con definiciones. Hace falta el documento «Vocabulario de Historia de España», que no está en el repositorio.
-- [ ] **Ampliar el eje cronológico hasta 1874.** El resumen del Bloque 4 llega hasta 1874, pero del Sexenio Democrático solo trae el enunciado, y del carlismo dice «ver ppt». Hace falta esa presentación y la parte del libro. Con ella se podrían añadir también la Primera Guerra Carlista y el Convenio de Vergara.
+- [x] **Ampliar el eje cronológico hasta 1898.** Hecho en diciembre de 2026 con una lista de hechos aprobada por el profesor (fuente «REV» en el juego). Si llegan los apuntes del Sexenio, el carlismo y la Restauración, conviene revisar con ellos las fechas exactas y las explicaciones de esas cartas.
 - [ ] **Bloques siguientes** (Restauración, siglo XX…). Juegos del mismo tipo cuando estén sus apuntes.
 
 ## Pendiente de configuración
