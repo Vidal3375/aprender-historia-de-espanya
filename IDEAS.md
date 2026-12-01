@@ -18,4 +18,4 @@ Lista de ideas pendientes para el repositorio. Norma para todas: el contenido sa
 
 ## Pendiente de configuración
 
-- [ ] **Activar GitHub Pages** (Settings → Pages → Deploy from a branch → `main` / root → Save). El eje cronológico quedará en https://vidal3375.github.io/aprender-historia-de-espanya/eje-cronologico.html
+- [x] **Activar GitHub Pages.** Activado. El eje cronológico está en https://vidal3375.github.io/aprender-historia-de-espanya/eje-cronologico.html
