@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aprender Historia de España</title>
+<meta name="claude:search" content="Portada en español que reúne actividades de Historia de España para 2.º de Bachillerato. El alumno elige entre un vocabulario con tarjetas y test y un juego de eje cronológico. Parece la sala de un museo: pared roja, cuadros con marco dorado y una cartela con el nombre de cada actividad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<style>
+/* Concepto: la sala de un museo de pintura de historia. Cada actividad es un
+   cuadro colgado en la pared roja, con su cartela debajo. Las actividades
+   están en «datos/actividades.js». Aspecto único y deliberado. */
+:root {
+  --pared: #6e2b24; --pared-osc: #571f1a; --blanco: #fdf9f4; --tinta: #221b14; --tenue: #5c4f42; --zocalo: #2b1a14;
+  --f-display: "IM Fell English", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --f-texto: "Alegreya Sans", "Gill Sans", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: var(--pared) linear-gradient(var(--pared), var(--pared-osc)); color: var(--blanco); font: 17px/1.5 var(--f-texto); overflow-x: clip; }
+h1, h2, p { margin: 0; }
+h1, h2 { font-family: var(--f-display); font-weight: 400; text-wrap: balance; }
+header, main, footer { width: 100%; padding-left: max(18px, env(safe-area-inset-left, 0px), calc(50% - 550px)); padding-right: max(18px, env(safe-area-inset-right, 0px), calc(50% - 550px)); }
+header { padding-top: calc(env(safe-area-inset-top, 0px) + clamp(26px, 5vw, 52px)); }
+h1 { font-size: clamp(2.4rem, 7vw, 4.2rem); line-height: 1; }
+header p { margin-top: 10px; font-size: 1.15rem; }
+main { flex: 1; padding-block: clamp(26px, 4vw, 44px) 52px; }
+ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 40px 34px; }
+li { max-width: 640px; }
+a.obra { display: grid; gap: 18px; color: inherit; text-decoration: none; }
+a.obra:focus-visible { outline: 3px solid #fff; outline-offset: 8px; }
+.marco { padding: 13px; border-radius: 2px; background: linear-gradient(135deg, #f0d594, #a67c2d 30%, #dcb765 52%, #8a6322 78%, #e2c27a); box-shadow: 0 16px 30px rgba(0,0,0,0.45), inset 0 0 0 1px rgba(60,35,5,0.5); transition: transform 180ms ease; }
+.marco img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; background: #efe9e2; box-shadow: 0 0 0 3px #5b3e12; }
+a.obra:hover .marco { transform: translateY(-4px); }
+.cartela { display: grid; gap: 6px; padding: 16px 18px 18px; background: var(--blanco); color: var(--tinta); border-radius: 2px; box-shadow: 0 5px 12px rgba(0,0,0,0.3); }
+.cartela h2 { font-size: 1.95rem; line-height: 1.1; }
+.dato { color: var(--tenue); font-weight: 500; }
+.entrar { justify-self: start; margin-top: 8px; padding: 9px 20px; min-height: 44px; border-radius: 3px; background: var(--pared); color: #fff; font-weight: 700; }
+a.obra:hover .entrar { background: var(--pared-osc); }
+footer { background: var(--zocalo); padding-block: 20px calc(env(safe-area-inset-bottom, 0px) + 22px); font-size: 0.95rem; }
+footer p + p { margin-top: 4px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Aprender Historia de España</h1>
+  <p>Actividades para 2.º de Bachillerato. Elige un cuadro para entrar.</p>
+</header>
+<main><ul id="sala"></ul></main>
+<footer>
+  <p>Tu progreso se guarda solo en el navegador que estés usando.</p>
+  <p id="obras"></p>
+</footer>
+<script src="datos/actividades.js"></script>
+<script>
+(function () {
+  "use strict";
+  var A = window.ACTIVIDADES_PORTADA || [];
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  document.getElementById("sala").innerHTML = A.map(function (a) {
+    return '<li><a class="obra" href="' + esc(a.enlace) + '"' + (/^https?:/.test(a.enlace) ? ' target="_blank" rel="noopener"' : "") + '><span class="marco"><img src="' + esc(a.imagen) + '" alt=""' + (a.encuadre ? ' style="object-position:' + esc(a.encuadre) + '"' : "") + "></span>" +
+      '<span class="cartela"><h2>' + esc(a.titulo) + '</h2><span class="dato">' + esc(a.tipo) + ", " + esc(a.periodo) + "</span><span>" + esc(a.texto) + '</span><span class="entrar">Entrar</span></span></a></li>';
+  }).join("");
+  document.getElementById("obras").innerHTML = "Obras: " + A.map(function (a) { return "<i>" + esc(a.obra.titulo) + "</i>, " + esc(a.obra.datos); }).join("; ") + ".";
+})();
+</script>
+</body>
+</html>

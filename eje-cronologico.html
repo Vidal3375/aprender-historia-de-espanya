@@ -87,7 +87,7 @@ header.barra {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   padding: 11px 20px; border-radius: var(--radio); cursor: pointer; font-weight: 500;
   border: 1px solid var(--oro); background: var(--oro); color: var(--noche);
-  transition: transform 120ms ease, background 120ms ease;
+  transition: transform 120ms ease, background 120ms ease; text-decoration: none;
 }
 .boton:hover { transform: translateY(-1px); }
 .boton.sec { background: transparent; color: var(--lienzo); border-color: var(--linea); }
@@ -344,7 +344,8 @@ main { flex: 1; padding-block: 24px 40px; }
           }).join("") +
         "</div>" +
         '<div class="acciones"><button class="boton sec" type="button" id="btn-repaso">Repasar el eje completo</button>' +
-        '<button class="boton sec" type="button" id="btn-creditos">Fuentes e imágenes</button></div>' +
+        '<button class="boton sec" type="button" id="btn-creditos">Fuentes e imágenes</button>' +
+        '<a class="boton sec" href="index.html">Ver todas las actividades</a></div>' +
       "</section>";
     main.querySelectorAll(".nivel").forEach(function (b) { b.addEventListener("click", function () { empezar(b.dataset.nivel); }); });
     document.getElementById("btn-repaso").addEventListener("click", repaso);
