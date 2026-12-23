@@ -1,7 +1,7 @@
 /* =====================================================================
    JUEGO: EJE CRONOLÓGICO · ESPAÑA 1800-1898
    ---------------------------------------------------------------------
-   Este archivo contiene TODO el contenido del juego «eje-cronologico.html».
+   Este archivo contiene TODO el contenido del juego «juego-eje.html».
    Puedes editarlo con cualquier editor de texto (o desde la web de GitHub).
 
    CADA CARTA (bloque { ... } dentro de "cartas"):

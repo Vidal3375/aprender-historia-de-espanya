@@ -18,4 +18,4 @@ Lista de ideas pendientes para el repositorio. Norma para todas: el contenido sa
 
 ## Pendiente de configuración
 
-- [x] **Activar GitHub Pages.** Activado. El eje cronológico está en https://vidal3375.github.io/aprender-historia-de-espanya/eje-cronologico.html
+- [x] **Activar GitHub Pages.** Activado. El único enlace que se reparte es la portada, https://vidal3375.github.io/aprender-historia-de-espanya/. La dirección antigua del eje (`eje-cronologico.html`) lleva a la portada; el juego está en `juego-eje.html`.

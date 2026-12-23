@@ -31,7 +31,7 @@ window.ACTIVIDADES_PORTADA = [
     periodo: "1800-1898",
     tipo: "Juego",
     texto: "Coloca guerras, tratados, constituciones y pronunciamientos en su sitio. Tienes tres vidas.",
-    enlace: "eje-cronologico.html",
+    enlace: "juego-eje.html",
     imagen: "img/eje/goya-tres-de-mayo.jpg",
     encuadre: "50% 60%",
     obra: { titulo: "El 3 de mayo en Madrid", datos: "Francisco de Goya, 1814. Museo del Prado" }
